@@ -53,9 +53,9 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 ```
-Puis ouvrir `notebook/jo.ipynb`.
+Puis ouvrir `01_exploration.ipynb`.
 
 ## Structure du dépôt
 - `data/` : fichiers CSV
-- `notebook/jo.ipynb` : analyse complète
+- `notebook/01_exploration.ipynb` : analyse complète
 - `images/` : graphiques
